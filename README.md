@@ -1,7 +1,7 @@
 # Banana Quest Project Structure
 
 ## Student Details
-- **Full Name**: Udayasooriyan Prabudeva  
+- **Full Name**: [Prabudeva Udayasooriyan](https://prabud0401.github.io/)  
 - **Email**: prabudeva.udayasooriyan@study.beds.ac.uk  
 - **University**: University of Bedfordshire  
 - **Registration Number**: 2431980  
